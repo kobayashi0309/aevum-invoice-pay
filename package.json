@@ -1,0 +1,27 @@
+{
+  "name": "aevum-invoice-pay",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Invoice Payments on QDay Aevum testnet: on-chain invoices paid in tUSD8, standard or gasless (EIP-3009). Built on the Aevum Starter Kit.",
+  "license": "MIT",
+  "packageManager": "pnpm@10.8.1",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "pnpm --filter web dev",
+    "build": "pnpm --filter web build",
+    "typecheck": "pnpm -r typecheck",
+    "example": "pnpm --filter examples run",
+    "check:shanghai": "node tools/check-shanghai.mjs contracts/out"
+  },
+  "pnpm": {
+    "overrides": {
+      "@base-org/account": "2.2.0",
+      "ws@>=8.0.0 <8.21.0": "^8.21.0"
+    },
+    "onlyBuiltDependencies": [
+      "esbuild"
+    ]
+  }
+}
